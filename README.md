@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**52 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**57 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -25,11 +25,11 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | Category | Listings | Find useful tools for |
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
-| [MCP & Agent Tools](#mcp--agent-tools) | 13 | MCP servers and protocol discovery |
+| [MCP & Agent Tools](#mcp--agent-tools) | 14 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 8 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 4 | Search engines, vectors and caches |
-| [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
+| [Privacy & Security](#privacy--security) | 7 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
 | [Indie Products & SaaS](#indie-products--saas) | 5 | CRM, surveys and analytics |
@@ -52,6 +52,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 - [Adspy](https://www.adspy.sh/) — Research a brand's public Meta and Google ads and organic TikTok, YouTube and Instagram posts from Claude, Claude Code or Codex through a hosted MCP server. **mcp, web**
 - [Agent Parts](https://agentparts.dev/data/) — Search agent tool profiles by interface and check which MCP servers document OAuth and a read-only option on the same connection. **mcp, api, web**
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Shared MCP messaging server and SQLite hub connecting AI coding agents across 15+ harnesses via channels, DMs, @mention wakeups, voting, and task tracking. **mcp, cli, desktop, self-hosted, api**
+- [BulkPublish](https://www.bulkpublish.com) — Schedule and publish posts to 15 social networks, answer comments and messages, and read analytics from a web app, REST API or hosted MCP server. **web, api, sdk, mcp**
 - [Eventtia MCP](https://www.eventtia.com/mcp-server/) — Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from an AI assistant. **mcp**
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) — Expose GitHub repositories, issues and pull requests to MCP clients. **mcp, self-hosted**
 - [Grades.com Reviews MCP](https://www.grades.com/product/reviews-mcp) — Read and search a business's Google and other online reviews, draft replies the owner approves and send review requests from an AI assistant. **mcp, web, api**
@@ -89,9 +90,13 @@ Each tool links directly to its official source. Entries are alphabetical within
 
 ## Privacy & Security
 
+- [age](https://github.com/FiloSottile/age) — Encrypt files from the command line or through a Go library. **cli, sdk**
 - [Authentik](https://github.com/goauthentik/authentik) — Manage identity, access and single sign-on. **web, self-hosted**
+- [Cryptomator](https://github.com/cryptomator/cryptomator) — Encrypt files on your device before syncing them to cloud storage. **desktop**
+- [KeePassXC](https://github.com/keepassxreboot/keepassxc) — Store and manage passwords in a local encrypted database. **desktop, cli**
 - [Trivy](https://github.com/aquasecurity/trivy) — Scan software artifacts and configuration for security issues. **cli**
 - [Vaultwarden](https://github.com/dani-garcia/vaultwarden) — Host a server compatible with Bitwarden clients. **self-hosted**
+- [VeraCrypt](https://github.com/veracrypt/VeraCrypt) — Create encrypted volumes and encrypt partitions or drives. **desktop, cli**
 
 ## Productivity & Collaboration
 
