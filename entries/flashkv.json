@@ -1,0 +1,24 @@
+{
+  "id": "flashkv",
+  "name": "FlashKV",
+  "category": "Data & Infrastructure",
+  "url": "https://github.com/YashrajMiyatra/FlashKV",
+  "source": "https://github.com/YashrajMiyatra/FlashKV",
+  "summary": "Run a Redis RESP2-compatible in-memory key-value store with cosine/Euclidean vector search, AOF persistence, and an embedded web dashboard.",
+  "tags": [
+    "redis",
+    "key-value-store",
+    "vector-search",
+    "python",
+    "cache"
+  ],
+  "interfaces": [
+    "cli",
+    "web"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "MIT",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}
