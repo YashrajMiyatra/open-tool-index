@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**51 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**52 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -26,7 +26,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | :--- | ---: | :--- |
 | [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
 | [MCP & Agent Tools](#mcp--agent-tools) | 13 | MCP servers and protocol discovery |
-| [Developer Tools](#developer-tools) | 8 | API clients, editors and developer environments |
+| [Developer Tools](#developer-tools) | 9 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
 | [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
@@ -66,6 +66,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 ## Developer Tools
 
 - [Bruno](https://github.com/usebruno/bruno) — Store and run API request collections in local files. **desktop, cli**
+- [GitPulse](https://github.com/YashrajMiyatra/gitpulse) — Profile Git repositories for churn hotspots, bus factor, historical blob bloat, and CI health gates from a Rust CLI and terminal UI. **cli**
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) — Explore and test HTTP APIs from a web interface. **web, self-hosted**
 - [jq](https://github.com/jqlang/jq) — Filter and transform JSON data from the command line. **cli**
 - [mise](https://github.com/jdx/mise) — Manage language runtimes and developer task environments. **cli**

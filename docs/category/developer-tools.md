@@ -1,6 +1,7 @@
 # Developer Tools
 
 - [Bruno](https://github.com/usebruno/bruno) — Store and run API request collections in local files. Tags: api client, rest, git. Source: https://github.com/usebruno/bruno
+- [GitPulse](https://github.com/YashrajMiyatra/gitpulse) — Profile Git repositories for churn hotspots, bus factor, historical blob bloat, and CI health gates from a Rust CLI and terminal UI. Tags: git, rust, cli, code-analysis, bus-factor. Source: https://github.com/YashrajMiyatra/gitpulse
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) — Explore and test HTTP APIs from a web interface. Tags: api testing, rest, developer tools. Source: https://github.com/hoppscotch/hoppscotch
 - [jq](https://github.com/jqlang/jq) — Filter and transform JSON data from the command line. Tags: json, command line, data processing. Source: https://github.com/jqlang/jq
 - [mise](https://github.com/jdx/mise) — Manage language runtimes and developer task environments. Tags: version manager, runtimes, cli. Source: https://github.com/jdx/mise

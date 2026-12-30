@@ -1,0 +1,23 @@
+{
+  "id": "gitpulse",
+  "name": "GitPulse",
+  "category": "Developer Tools",
+  "url": "https://github.com/YashrajMiyatra/gitpulse",
+  "source": "https://github.com/YashrajMiyatra/gitpulse",
+  "summary": "Profile Git repositories for churn hotspots, bus factor, historical blob bloat, and CI health gates from a Rust CLI and terminal UI.",
+  "tags": [
+    "git",
+    "rust",
+    "cli",
+    "code-analysis",
+    "bus-factor"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "MIT",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}
