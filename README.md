@@ -8,7 +8,7 @@
 
 Discover by task. Compare the facts. Contribute something useful.
 
-**51 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
+**52 listings** &nbsp;·&nbsp; **11 categories** &nbsp;·&nbsp; Updated 2026-12-30
 
 **[Open the live directory →](https://zer-0ne.github.io/open-tool-index/)**
 
@@ -28,7 +28,7 @@ Open Tool Index is a community-maintained collection of software for humans and 
 | [MCP & Agent Tools](#mcp--agent-tools) | 13 | MCP servers and protocol discovery |
 | [Developer Tools](#developer-tools) | 8 | API clients, editors and developer environments |
 | [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
-| [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
+| [Data & Infrastructure](#data--infrastructure) | 4 | Search engines, vectors and caches |
 | [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
 | [Productivity & Collaboration](#productivity--collaboration) | 4 | Notes, diagrams and teamwork |
 | [Documents & Files](#documents--files) | 3 | PDF utilities and document management |
@@ -83,6 +83,7 @@ Each tool links directly to its official source. Entries are alphabetical within
 ## Data & Infrastructure
 
 - [Meilisearch](https://github.com/meilisearch/meilisearch) — Add fast full-text search to applications. **api, self-hosted**
+- [NovaSearch](https://github.com/YashrajMiyatra/novasearch) — Run hybrid lexical BM25, dense cosine vector search, and Reciprocal Rank Fusion from a pure-Python CLI and library. **cli, sdk**
 - [Qdrant](https://github.com/qdrant/qdrant) — Store vectors and run similarity searches. **api, self-hosted**
 - [Valkey](https://github.com/valkey-io/valkey) — Use an in-memory data store for caches and data structures. **api, self-hosted**
 

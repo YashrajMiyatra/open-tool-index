@@ -1,0 +1,24 @@
+{
+  "id": "novasearch",
+  "name": "NovaSearch",
+  "category": "Data & Infrastructure",
+  "url": "https://github.com/YashrajMiyatra/novasearch",
+  "source": "https://github.com/YashrajMiyatra/novasearch",
+  "summary": "Run hybrid lexical BM25, dense cosine vector search, and Reciprocal Rank Fusion from a pure-Python CLI and library.",
+  "tags": [
+    "search-engine",
+    "bm25",
+    "vector-search",
+    "hybrid-search",
+    "python"
+  ],
+  "interfaces": [
+    "cli",
+    "sdk"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "MIT",
+  "checked": "2026-12-30",
+  "verification": "public-nonarchived-repository"
+}
